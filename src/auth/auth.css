@@ -1,0 +1,103 @@
+.ga-auth { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); background: #f3f6fb; color: #0f172a; }
+.ga-auth-hero { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; padding: 48px 56px; color: #fff; background: linear-gradient(160deg, #0b1d3a 0%, #13305e 58%, #1d4f9c 100%); }
+.ga-auth-hero::after { content: ''; position: absolute; right: -220px; bottom: -240px; width: 560px; height: 560px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .08); box-shadow: 0 0 0 90px rgba(255, 255, 255, .025); pointer-events: none; }
+.ga-brand { display: inline-flex; align-items: center; gap: 11px; color: inherit; font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700; letter-spacing: -.02em; background: none; border: 0; padding: 0; cursor: pointer; }
+.ga-brand b { color: #93c5fd; font-weight: 700; }
+.ga-strength { display: grid; gap: 8px; margin-bottom: 10px; }
+.ga-strength-track { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.ga-strength-track i { height: 6px; border-radius: 999px; background: #e2e8f0; transition: background .2s ease; }
+.ga-strength-track i.filled.level-1 { background: #dc2626; }
+.ga-strength-track i.filled.level-2 { background: #d97706; }
+.ga-strength-track i.filled.level-3 { background: #2563eb; }
+.ga-strength-track i.filled.level-4 { background: #15803d; }
+.ga-strength span { color: #475569; font-size: 12px; }
+.ga-brand-mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 11px; color: #fff; background: #2563eb; box-shadow: 0 10px 24px rgba(37, 99, 235, .35); }
+.ga-hero-copy { position: relative; z-index: 1; max-width: 500px; margin-top: auto; margin-bottom: auto; padding-top: 40px; }
+.ga-eyebrow { display: inline-block; color: #93c5fd; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.ga-hero-copy h1 { margin: 16px 0; color: #fff; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.12; }
+.ga-hero-copy > p { color: #c4d4ec; font-size: 16px; line-height: 1.7; }
+.ga-feature-list { display: grid; gap: 14px; margin: 32px 0 0; padding: 0; list-style: none; }
+.ga-feature-list li { display: flex; align-items: flex-start; gap: 12px; color: #e2ebf8; font-size: 14px; line-height: 1.5; }
+.ga-feature-list svg { flex: none; margin-top: 2px; color: #60a5fa; }
+.ga-hero-foot { position: relative; z-index: 1; color: #9fb4d6; font-size: 12px; }
+.ga-auth-panel { display: flex; align-items: center; justify-content: center; padding: 40px 24px; }
+.ga-auth-card { width: 100%; max-width: 440px; padding: 40px; border: 1px solid #e1e9f5; border-radius: 18px; background: #fff; box-shadow: 0 24px 60px rgba(11, 29, 58, .1); animation: ga-rise .45s ease both; }
+.ga-auth-card.wide { max-width: 580px; }
+.ga-card-head h2 { margin: 8px 0 8px; color: #0b1d3a; font-size: 28px; line-height: 1.2; }
+.ga-card-head p { color: #64748b; font-size: 14px; line-height: 1.6; }
+.ga-form { display: grid; gap: 18px; margin-top: 28px; }
+.ga-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.ga-form-grid .full { grid-column: 1 / -1; }
+.ga-field { display: grid; gap: 7px; }
+.ga-field > label { color: #1e293b; font-size: 13px; font-weight: 600; }
+.ga-input-wrap { position: relative; display: flex; align-items: center; }
+.ga-input-icon { position: absolute; left: 14px; color: #94a3b8; pointer-events: none; }
+.ga-input { width: 100%; height: 46px; padding: 0 14px 0 42px; border: 1px solid #cbd6e6; border-radius: 10px; background: #fff; color: #0f172a; font: inherit; font-size: 14px; outline: none; transition: border-color .18s ease, box-shadow .18s ease; appearance: none; }
+select.ga-input { padding-right: 36px; background-image: linear-gradient(45deg, transparent 50%, #64748b 50%), linear-gradient(135deg, #64748b 50%, transparent 50%); background-position: calc(100% - 17px) 20px, calc(100% - 12px) 20px; background-size: 5px 5px; background-repeat: no-repeat; cursor: pointer; }
+.ga-input.no-icon { padding-left: 14px; }
+.ga-input.has-toggle { padding-right: 50px; }
+.ga-input::placeholder { color: #94a3b8; }
+.ga-input:focus { border-color: #2563eb; box-shadow: 0 0 0 4px rgba(37, 99, 235, .15); }
+.ga-input[aria-invalid='true'] { border-color: #dc2626; box-shadow: 0 0 0 4px rgba(220, 38, 38, .1); }
+.ga-toggle { position: absolute; right: 6px; display: grid; place-items: center; width: 36px; height: 36px; border: 0; border-radius: 8px; background: none; color: #64748b; cursor: pointer; transition: background .15s ease, color .15s ease; }
+.ga-toggle:hover, .ga-toggle[aria-pressed='true'] { background: #eaf2ff; color: #1d4ed8; }
+.ga-error { display: flex; align-items: center; gap: 6px; color: #b91c1c; font-size: 12px; line-height: 1.4; }
+.ga-hint { color: #64748b; font-size: 12px; line-height: 1.5; }
+.ga-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; }
+.ga-check { display: inline-flex; align-items: center; gap: 8px; color: #334155; cursor: pointer; }
+.ga-check input { width: 16px; height: 16px; accent-color: #2563eb; cursor: pointer; }
+.ga-link { padding: 0; border: 0; background: none; color: #1d4ed8; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none; }
+.ga-link:hover { text-decoration: underline; }
+.ga-btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; width: 100%; height: 48px; border: 1px solid transparent; border-radius: 10px; background: linear-gradient(135deg, #1d4ed8, #2563eb); color: #fff; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; box-shadow: 0 10px 22px rgba(37, 99, 235, .28); transition: transform .15s ease, box-shadow .2s ease, opacity .2s ease; text-decoration: none; }
+.ga-btn:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 14px 28px rgba(37, 99, 235, .34); }
+.ga-btn:active:not(:disabled) { transform: translateY(0); }
+.ga-btn:disabled { opacity: .75; cursor: progress; }
+.ga-btn.secondary { border-color: #cbd6e6; background: #fff; color: #1e3a8a; box-shadow: none; }
+.ga-btn.secondary:hover:not(:disabled) { background: #f5f8ff; box-shadow: none; }
+.ga-btn:focus-visible, .ga-link:focus-visible, .ga-toggle:focus-visible, .ga-back:focus-visible { outline: 3px solid rgba(37, 99, 235, .35); outline-offset: 2px; }
+.ga-spinner { width: 18px; height: 18px; border: 2px solid rgba(255, 255, 255, .35); border-top-color: #fff; border-radius: 50%; animation: ga-spin .7s linear infinite; }
+.ga-alert { display: flex; align-items: flex-start; gap: 10px; margin-top: 22px; padding: 12px 14px; border-radius: 10px; font-size: 13px; line-height: 1.5; animation: ga-rise .3s ease both; }
+.ga-alert.error { border: 1px solid #fecaca; background: #fef2f2; color: #991b1b; }
+.ga-alert.success { border: 1px solid #bbf7d0; background: #f0fdf4; color: #166534; }
+.ga-alert svg { flex: none; margin-top: 1px; }
+.ga-rules { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; margin: 0; padding: 0; list-style: none; color: #64748b; font-size: 12px; }
+.ga-rules li { display: flex; align-items: center; gap: 6px; transition: color .2s ease; }
+.ga-rules li.met { color: #15803d; }
+.ga-card-head-title { margin: 0; color: #0f172a; font-size: 20px; font-weight: 600; line-height: 1.2; }
+.ga-foot { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px; margin-top: 24px; color: #64748b; font-size: 14px; }
+.ga-back { display: inline-flex; align-items: center; gap: 6px; margin-bottom: 20px; padding: 0; border: 0; background: none; color: #475569; font: inherit; font-size: 13px; cursor: pointer; }
+.ga-back:hover { color: #1d4ed8; }
+.ga-success { text-align: center; }
+.ga-success-icon { display: grid; place-items: center; width: 60px; height: 60px; margin: 0 auto 18px; border-radius: 50%; background: #dcfce7; color: #15803d; animation: ga-pop .4s ease both; }
+.ga-success .ga-btn { margin-top: 26px; }
+.ga-success .ga-link { display: inline-block; margin-top: 14px; }
+.ga-note { margin-top: 18px; color: #94a3b8; font-size: 11px; text-align: center; line-height: 1.5; }
+@keyframes ga-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes ga-pop { from { opacity: 0; transform: scale(.7); } to { opacity: 1; transform: none; } }
+@keyframes ga-spin { to { transform: rotate(360deg); } }
+@media (max-width: 900px) {
+  .ga-auth { grid-template-columns: 1fr; }
+  .ga-auth-hero { gap: 24px; padding: 28px 24px; }
+  .ga-hero-copy { padding-top: 16px; }
+  .ga-hero-copy h1 { font-size: 28px; }
+  .ga-feature-list, .ga-hero-foot { display: none; }
+  .ga-auth-panel { padding: 24px 16px 40px; }
+  .ga-auth-card { padding: 28px 22px; }
+}
+@media (max-width: 520px) {
+  .ga-form-grid, .ga-rules { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ga-auth-card, .ga-alert, .ga-success-icon, .ga-spinner { animation: none; }
+}
+
+/* Development / production OTP verification step */
+.ga-otp-hero { display: flex; justify-content: center; margin-bottom: 18px; }
+.ga-otp-badge { display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 18px; background: linear-gradient(135deg, #6d35d8, #8b5cf6); color: #fff; box-shadow: 0 12px 26px rgba(109, 53, 216, .3); animation: ga-rise .35s ease both; }
+.ga-otp-row { display: flex; gap: 10px; justify-content: center; margin: 6px 0 4px; }
+.ga-otp-input { width: 46px; height: 54px; text-align: center; font-size: 22px; font-weight: 600; color: #17172d; background: #ffffff; border: 1px solid #dfe1e9; border-radius: 10px; outline: none; transition: border-color .15s ease, box-shadow .15s ease; }
+.ga-otp-input:focus { border-color: #6d35d8; box-shadow: 0 0 0 3px #eee8ff; }
+.ga-otp-input[aria-invalid="true"] { border-color: #c0392b; box-shadow: 0 0 0 3px #fbe4e0; }
+.ga-otp-input:disabled { background: #f7f5fc; }
+.ga-link.inline { display: inline; margin-left: 4px; }
+@media (max-width: 480px) { .ga-otp-input { width: 40px; height: 48px; font-size: 19px; } .ga-otp-row { gap: 7px; } }
